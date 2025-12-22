@@ -6,6 +6,15 @@
   --orange:#ff7a00;
 }
 
+.info-header {
+  width: 200px;
+  padding-left: 15px;
+  margin: 10px auto 0;
+  place-items:center;
+  border: 1px solid var(--muted);
+  background: var(--orange);
+}
+
 body{
   margin:0;
   min-height:100vh;
@@ -16,8 +25,8 @@ body{
 }
 
 .flyer{
-  width:min(420px, 95vw);
-  aspect-ratio: 401 / 603;
+  width:min(420px);
+  aspect-ratio: 401 / 770;
   position:relative;
   color:var(--white);
   background-image: url("/img/background.png");
@@ -41,20 +50,53 @@ body{
   text-align:center;
 }
 
-h1{
-  margin: 0;
-  line-height: .95;
-  letter-spacing: 1px;
-  font-weight: 900;
-  font-size: 56px;
-  color: var(--orange);
+.logo{
+  position: relative;
+  display: inline-block;
+  height: 90px;              /* adjust */
+  padding: 10px 70px;        /* space for big B/S */
+  font-family: "Caveat", cursive; /* or your handwritten font */
+  color: #d8771c;            /* your orange */
   text-transform: uppercase;
+}
+
+/* big side letters */
+.logo .big{
+  position: absolute;
+  top: 35%;
+  transform: translateY(-50%);
+  font-size: 80px;          /* adjust */
+  font-weight: 400;
+  line-height: 1;
+}
+
+.logo .big-b{ left: 27px; }
+.logo .big-s{ right: 5px; }
+
+/* middle words */
+.logo .top,
+.logo .bottom{
+  display: block;
+  text-align: center;
+  line-height: 1;
+  letter-spacing: 2px;       /* adjust */
+}
+
+.logo .top{
+  font-size: 28px;
+  transform: translateX(8px); /* tiny shift like in image */
+}
+
+.logo .bottom{
+  font-size: 34px;
+  margin-top: 6px;
+  transform: translateX(8px);
 }
 
 .subtitle{
   margin-top: 14px;
   font-size: 18px;
-  color: var(--white);
+  color: var(--orange);
   opacity: .95;
 }
 
