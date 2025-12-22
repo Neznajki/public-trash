@@ -48,6 +48,7 @@ body{
   position:relative;
   padding: 40px 34px 92px;
   text-align:center;
+  filter: brightness(1.3) contrast(1.4);
 }
 
 .logo{
@@ -55,7 +56,6 @@ body{
   display: inline-block;
   height: 90px;              /* adjust */
   padding: 10px 70px;        /* space for big B/S */
-  font-family: "Caveat", cursive; /* or your handwritten font */
   color: #d8771c;            /* your orange */
   text-transform: uppercase;
 }
@@ -65,13 +65,13 @@ body{
   position: absolute;
   top: 35%;
   transform: translateY(-50%);
-  font-size: 80px;          /* adjust */
+  font-size: 86px;          /* adjust */
   font-weight: 400;
   line-height: 1;
 }
 
-.logo .big-b{ left: 27px; }
-.logo .big-s{ right: 5px; }
+.logo .big-b{ left: 30px; }
+.logo .big-s{ right: 20px; }
 
 /* middle words */
 .logo .top,
@@ -97,7 +97,6 @@ body{
   margin-top: 14px;
   font-size: 18px;
   color: var(--orange);
-  opacity: .95;
 }
 
 .section-title{
